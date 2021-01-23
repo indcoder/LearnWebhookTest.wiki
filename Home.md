@@ -4,4 +4,4 @@ Added some text :-)
 
 Testing Webhook
 
-Triggering FaaS
+Triggering FaaS.
